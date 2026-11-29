@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-29 12:24:50",
-  "generated_at_wib": "2026-11-29 19:24:50",
+  "generated_at_utc": "2026-11-29 13:02:16",
+  "generated_at_wib": "2026-11-29 20:02:16",
   "chain": {
     "id": 177,
     "name": "HSK Chain mainnet",
@@ -12,24 +12,25 @@
   "live": {
     "ETH": {
       "symbol": "ETH",
-      "fetched_at": 1795955245,
+      "fetched_at": 1795957700,
       "twap6": 1638329786,
       "ref6": 1613578104,
-      "chainlink_age_s": 8522
+      "chainlink_age_s": 10977
     },
     "BTC": {
       "symbol": "BTC",
-      "fetched_at": 1795955245,
+      "fetched_at": 1795957700,
       "twap6": 59127480433,
       "ref6": 59409144632,
-      "chainlink_age_s": 19100
+      "chainlink_age_s": 21555
     },
     "HSK": {
       "symbol": "HSK",
-      "fetched_at": 1795955245,
-      "twap6": 79973,
+      "fetched_at": 1795957700,
+      "twap6": null,
+      "twap_error": "POST https://mainnet.hskchain.net failed after 5 tries: IncompleteRead(550 bytes read)",
       "ref6": 80035,
-      "chainlink_age_s": 16908
+      "chainlink_age_s": 19363
     }
   },
   "mandate": {
@@ -40,9 +41,9 @@
     "live_swaps_allowed": false
   },
   "mandate_state": {
-    "last_fill_at": 1795949389,
-    "cooldown_remaining_s": 0,
-    "daily_loss_today_usdt": 0.0
+    "last_fill_at": 1795957187,
+    "cooldown_remaining_s": 151,
+    "daily_loss_today_usdt": 0.451338
   },
   "positions": [
     {
@@ -83,6 +84,51 @@
       "closed": true,
       "close_reason": "take-profit",
       "realised_pnl6": 301788
+    },
+    {
+      "id": 3,
+      "asset": "ETH",
+      "direction": "LONG",
+      "entry6": 1638329786,
+      "notional_usdt": 24.925,
+      "stop6": 1621946488,
+      "target6": null,
+      "opened_at": 1795955963,
+      "closed": true,
+      "close_reason": "stop-loss",
+      "realised_pnl6": -451338
+    },
+    {
+      "id": 4,
+      "asset": "BTC",
+      "direction": "LONG",
+      "entry6": 59127480433,
+      "notional_usdt": 24.925,
+      "stop6": 58536205628,
+      "target6": 62600000000,
+      "opened_at": 1795956733,
+      "closed": false,
+      "close_reason": "",
+      "realised_pnl6": null,
+      "current_twap6": 59127480433,
+      "running_pnl6": -74775,
+      "dist_to_stop_bps": 100,
+      "dist_to_target_bps": 587
+    },
+    {
+      "id": 5,
+      "asset": "HSK",
+      "direction": "LONG",
+      "entry6": 79973,
+      "notional_usdt": 24.925,
+      "stop6": 79173,
+      "target6": 82570,
+      "opened_at": 1795957187,
+      "closed": false,
+      "close_reason": "",
+      "realised_pnl6": null,
+      "current_twap6": null,
+      "running_pnl6": null
     }
   ],
   "signals": [
@@ -533,15 +579,159 @@
       "won": false,
       "horizon_price6": 0,
       "brier_bps": 0
+    },
+    {
+      "id": 28,
+      "timestamp": 1795955945,
+      "asset": "ETH",
+      "direction": "LONG",
+      "confidence_bps": 7030,
+      "twap6": 1638329786,
+      "ref6": 1613578104,
+      "deviation_bps": 153,
+      "decision": "PAPER_FILL",
+      "reason": "spread 153bps, fee edge 93bps over 0.60% round-trip, rr 2.54x, no Hyperliquid market",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 29,
+      "timestamp": 1795956001,
+      "asset": "BTC",
+      "direction": "LONG",
+      "confidence_bps": 5970,
+      "twap6": 59127480433,
+      "ref6": 59409144632,
+      "deviation_bps": 47,
+      "decision": "REJECTED",
+      "reason": "cooldown: last fill 3s ago, need 300s",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 30,
+      "timestamp": 1795956059,
+      "asset": "HSK",
+      "direction": "LONG",
+      "confidence_bps": 5570,
+      "twap6": 79973,
+      "ref6": 80035,
+      "deviation_bps": 7,
+      "decision": "REJECTED",
+      "reason": "cooldown: last fill 37s ago, need 300s",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 31,
+      "timestamp": 1795956405,
+      "asset": "BTC",
+      "direction": "LONG",
+      "confidence_bps": 5770,
+      "twap6": 59127480433,
+      "ref6": 59409144632,
+      "deviation_bps": 47,
+      "decision": "PAPER_FILL",
+      "reason": "spread 47bps, fee edge -13bps over 0.60% round-trip, rr 1.47x, funding +0.00001250/8h disagrees",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 32,
+      "timestamp": 1795956593,
+      "asset": "BTC",
+      "direction": "LONG",
+      "confidence_bps": 5770,
+      "twap6": 59127480433,
+      "ref6": 59409144632,
+      "deviation_bps": 47,
+      "decision": "PAPER_FILL",
+      "reason": "spread 47bps, fee edge -13bps over 0.60% round-trip, rr 5.87x, funding +0.00001250/8h disagrees",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 33,
+      "timestamp": 1795956711,
+      "asset": "BTC",
+      "direction": "LONG",
+      "confidence_bps": 5770,
+      "twap6": 59127480433,
+      "ref6": 59409144632,
+      "deviation_bps": 47,
+      "decision": "PAPER_FILL",
+      "reason": "spread 47bps, fee edge -13bps over 0.60% round-trip, rr 5.87x, funding +0.00001250/8h disagrees",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 34,
+      "timestamp": 1795956779,
+      "asset": "HSK",
+      "direction": "LONG",
+      "confidence_bps": 5570,
+      "twap6": 79973,
+      "ref6": 80035,
+      "deviation_bps": 7,
+      "decision": "REJECTED",
+      "reason": "cooldown: last fill 4s ago, need 300s",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 35,
+      "timestamp": 1795957151,
+      "asset": "HSK",
+      "direction": "LONG",
+      "confidence_bps": 5570,
+      "twap6": 79973,
+      "ref6": 80035,
+      "deviation_bps": 7,
+      "decision": "PAPER_FILL",
+      "reason": "spread 7bps, fee edge -53bps over 0.60% round-trip, rr 3.24x, no Hyperliquid market",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 36,
+      "timestamp": 1795957235,
+      "asset": "BTC",
+      "direction": "LONG",
+      "confidence_bps": 5770,
+      "twap6": 59127480433,
+      "ref6": 59409144632,
+      "deviation_bps": 47,
+      "decision": "REJECTED",
+      "reason": "cooldown: last fill 7s ago, need 300s",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
     }
   ],
   "summary": {
-    "signals_total": 28,
+    "signals_total": 37,
     "signals_graded": 11,
     "mean_brier_bps": 2905.7272727272725,
     "direction_wins": 4,
-    "positions_open": 0,
-    "positions_closed": 3,
-    "total_pnl_usdt_net": 1.025351
+    "positions_open": 2,
+    "positions_closed": 4,
+    "total_pnl_usdt_net": 0.499238
   }
 }
