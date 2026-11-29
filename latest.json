@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-29 11:01:25",
-  "generated_at_wib": "2026-11-29 18:01:25",
+  "generated_at_utc": "2026-11-29 12:24:50",
+  "generated_at_wib": "2026-11-29 19:24:50",
   "chain": {
     "id": 177,
     "name": "HSK Chain mainnet",
@@ -12,24 +12,24 @@
   "live": {
     "ETH": {
       "symbol": "ETH",
-      "fetched_at": 1795950232,
+      "fetched_at": 1795955245,
       "twap6": 1638329786,
       "ref6": 1613578104,
-      "chainlink_age_s": 3509
+      "chainlink_age_s": 8522
     },
     "BTC": {
       "symbol": "BTC",
-      "fetched_at": 1795950232,
-      "twap6": 59115656710,
+      "fetched_at": 1795955245,
+      "twap6": 59127480433,
       "ref6": 59409144632,
-      "chainlink_age_s": 14087
+      "chainlink_age_s": 19100
     },
     "HSK": {
       "symbol": "HSK",
-      "fetched_at": 1795950232,
+      "fetched_at": 1795955245,
       "twap6": 79973,
       "ref6": 80035,
-      "chainlink_age_s": 11895
+      "chainlink_age_s": 16908
     }
   },
   "mandate": {
@@ -97,10 +97,10 @@
       "deviation_bps": 64,
       "decision": "REJECTED",
       "reason": "gap 64bps below fire threshold 100bps",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 1670422068,
+      "brier_bps": 4019
     },
     {
       "id": 1,
@@ -113,10 +113,10 @@
       "deviation_bps": 25,
       "decision": "REJECTED",
       "reason": "gap 25bps below fire threshold 100bps",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 59115656710,
+      "brier_bps": 3540
     },
     {
       "id": 2,
@@ -129,10 +129,10 @@
       "deviation_bps": 68,
       "decision": "REJECTED",
       "reason": "gap 68bps below fire threshold 100bps",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 79973,
+      "brier_bps": 1459
     },
     {
       "id": 3,
@@ -145,10 +145,10 @@
       "deviation_bps": 64,
       "decision": "REJECTED",
       "reason": "gap 64bps below fire threshold 100bps",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 1670422068,
+      "brier_bps": 3528
     },
     {
       "id": 4,
@@ -161,10 +161,10 @@
       "deviation_bps": 25,
       "decision": "REJECTED",
       "reason": "gap 25bps below fire threshold 100bps",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 59115656710,
+      "brier_bps": 3540
     },
     {
       "id": 5,
@@ -177,10 +177,10 @@
       "deviation_bps": 68,
       "decision": "REJECTED",
       "reason": "gap 68bps below fire threshold 100bps",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 79973,
+      "brier_bps": 3819
     },
     {
       "id": 6,
@@ -193,10 +193,10 @@
       "deviation_bps": 64,
       "decision": "REJECTED",
       "reason": "gap 64bps below fire threshold 100bps",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 1638329786,
+      "brier_bps": 3528
     },
     {
       "id": 7,
@@ -209,10 +209,10 @@
       "deviation_bps": 25,
       "decision": "REJECTED",
       "reason": "gap 25bps below fire threshold 100bps",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 59127480433,
+      "brier_bps": 1640
     },
     {
       "id": 8,
@@ -225,10 +225,10 @@
       "deviation_bps": 64,
       "decision": "REJECTED",
       "reason": "gap 64bps below fire threshold 100bps",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 1638329786,
+      "brier_bps": 3528
     },
     {
       "id": 9,
@@ -241,10 +241,10 @@
       "deviation_bps": 25,
       "decision": "REJECTED",
       "reason": "gap 25bps below fire threshold 100bps",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 59127480433,
+      "brier_bps": 1640
     },
     {
       "id": 10,
@@ -257,10 +257,10 @@
       "deviation_bps": 35,
       "decision": "REJECTED",
       "reason": "gap 35bps below fire threshold 100bps",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 79973,
+      "brier_bps": 1722
     },
     {
       "id": 11,
@@ -537,9 +537,9 @@
   ],
   "summary": {
     "signals_total": 28,
-    "signals_graded": 0,
-    "mean_brier_bps": null,
-    "direction_wins": 0,
+    "signals_graded": 11,
+    "mean_brier_bps": 2905.7272727272725,
+    "direction_wins": 4,
     "positions_open": 0,
     "positions_closed": 3,
     "total_pnl_usdt_net": 1.025351
