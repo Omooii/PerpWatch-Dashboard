@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-29 10:10:17",
-  "generated_at_wib": "2026-11-29 17:10:17",
+  "generated_at_utc": "2026-11-29 10:43:13",
+  "generated_at_wib": "2026-11-29 17:43:13",
   "chain": {
     "id": 177,
     "name": "HSK Chain mainnet",
@@ -12,24 +12,24 @@
   "live": {
     "ETH": {
       "symbol": "ETH",
-      "fetched_at": 1795947108,
-      "twap6": 1646376899,
+      "fetched_at": 1795949078,
+      "twap6": 1638329786,
       "ref6": 1613578104,
-      "chainlink_age_s": 385
+      "chainlink_age_s": 2355
     },
     "BTC": {
       "symbol": "BTC",
-      "fetched_at": 1795947108,
+      "fetched_at": 1795949078,
       "twap6": 59115656710,
       "ref6": 59409144632,
-      "chainlink_age_s": 10963
+      "chainlink_age_s": 12933
     },
     "HSK": {
       "symbol": "HSK",
-      "fetched_at": 1795947108,
+      "fetched_at": 1795949078,
       "twap6": 79973,
       "ref6": 80035,
-      "chainlink_age_s": 8771
+      "chainlink_age_s": 10741
     }
   },
   "mandate": {
@@ -40,8 +40,8 @@
     "live_swaps_allowed": false
   },
   "mandate_state": {
-    "last_fill_at": 1795946939,
-    "cooldown_remaining_s": 222,
+    "last_fill_at": 1795948921,
+    "cooldown_remaining_s": 228,
     "daily_loss_today_usdt": 0.0
   },
   "positions": [
@@ -57,10 +57,27 @@
       "closed": false,
       "close_reason": "",
       "realised_pnl6": null,
-      "current_twap6": 1646376899,
+      "current_twap6": 1638329786,
+      "running_pnl6": 47052,
+      "dist_to_stop_bps": 148,
+      "dist_to_target_bps": 150
+    },
+    {
+      "id": 1,
+      "asset": "ETH",
+      "direction": "SHORT",
+      "entry6": 1638329786,
+      "notional_usdt": 24.925,
+      "stop6": 1654713083,
+      "target6": 1613578104,
+      "opened_at": 1795948921,
+      "closed": false,
+      "close_reason": "",
+      "realised_pnl6": null,
+      "current_twap6": 1638329786,
       "running_pnl6": -74775,
       "dist_to_stop_bps": 99,
-      "dist_to_target_bps": 199
+      "dist_to_target_bps": 151
     }
   ],
   "signals": [
@@ -287,15 +304,63 @@
       "won": false,
       "horizon_price6": 0,
       "brier_bps": 0
+    },
+    {
+      "id": 14,
+      "timestamp": 1795948911,
+      "asset": "ETH",
+      "direction": "SHORT",
+      "confidence_bps": 6830,
+      "twap6": 1638329786,
+      "ref6": 1613578104,
+      "deviation_bps": 153,
+      "decision": "PAPER_FILL",
+      "reason": "spread 153bps, fee edge 93bps over 0.60% round-trip, rr 1.51x, funding -0.00000016/8h disagrees",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 15,
+      "timestamp": 1795948937,
+      "asset": "BTC",
+      "direction": "SHORT",
+      "confidence_bps": 5790,
+      "twap6": 59115656710,
+      "ref6": 59409144632,
+      "deviation_bps": 49,
+      "decision": "REJECTED",
+      "reason": "gap 49bps below fire threshold 100bps",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 16,
+      "timestamp": 1795948967,
+      "asset": "HSK",
+      "direction": "SHORT",
+      "confidence_bps": 5570,
+      "twap6": 79973,
+      "ref6": 80035,
+      "deviation_bps": 7,
+      "decision": "REJECTED",
+      "reason": "gap 7bps below fire threshold 100bps",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
     }
   ],
   "summary": {
-    "signals_total": 14,
+    "signals_total": 17,
     "signals_graded": 0,
     "mean_brier_bps": null,
     "direction_wins": 0,
-    "positions_open": 1,
+    "positions_open": 2,
     "positions_closed": 0,
-    "total_pnl_usdt_net": -0.074775
+    "total_pnl_usdt_net": -0.027723
   }
 }
