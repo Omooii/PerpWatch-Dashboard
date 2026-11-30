@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-30 11:20:35",
-  "generated_at_wib": "2026-11-30 18:20:35",
+  "generated_at_utc": "2026-11-30 15:14:02",
+  "generated_at_wib": "2026-11-30 22:14:02",
   "chain": {
     "id": 177,
     "name": "HSK Chain mainnet",
@@ -12,24 +12,24 @@
   "live": {
     "ETH": {
       "symbol": "ETH",
-      "fetched_at": 1796037830,
+      "fetched_at": 1796051833,
       "twap6": 1654298107,
       "ref6": 1651916430,
-      "chainlink_age_s": 7761
+      "chainlink_age_s": 21764
     },
     "BTC": {
       "symbol": "BTC",
-      "fetched_at": 1796037830,
-      "twap6": 60460767484,
+      "fetched_at": 1796051833,
+      "twap6": 59121568276,
       "ref6": 59680494390,
-      "chainlink_age_s": 50117
+      "chainlink_age_s": 64120
     },
     "HSK": {
       "symbol": "HSK",
-      "fetched_at": 1796037830,
+      "fetched_at": 1796051833,
       "twap6": 79653,
       "ref6": 79967,
-      "chainlink_age_s": 13079
+      "chainlink_age_s": 27082
     }
   },
   "mandate": {
@@ -109,10 +109,10 @@
       "closed": false,
       "close_reason": "",
       "realised_pnl6": null,
-      "current_twap6": 60460767484,
-      "running_pnl6": 487267,
-      "dist_to_stop_bps": 325,
-      "dist_to_target_bps": 361
+      "current_twap6": 59121568276,
+      "running_pnl6": -77267,
+      "dist_to_stop_bps": 99,
+      "dist_to_target_bps": 588
     },
     {
       "id": 5,
@@ -609,10 +609,10 @@
       "deviation_bps": 153,
       "decision": "PAPER_FILL",
       "reason": "spread 153bps, fee edge 93bps over 0.60% round-trip, rr 2.54x, no Hyperliquid market",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 1654298107,
+      "brier_bps": 882
     },
     {
       "id": 29,
@@ -625,10 +625,10 @@
       "deviation_bps": 47,
       "decision": "REJECTED",
       "reason": "cooldown: last fill 3s ago, need 300s",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 60460767484,
+      "brier_bps": 1624
     },
     {
       "id": 30,
@@ -641,10 +641,10 @@
       "deviation_bps": 7,
       "decision": "REJECTED",
       "reason": "cooldown: last fill 37s ago, need 300s",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 79653,
+      "brier_bps": 3102
     },
     {
       "id": 31,
@@ -657,10 +657,10 @@
       "deviation_bps": 47,
       "decision": "PAPER_FILL",
       "reason": "spread 47bps, fee edge -13bps over 0.60% round-trip, rr 1.47x, funding +0.00001250/8h disagrees",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 60460767484,
+      "brier_bps": 1789
     },
     {
       "id": 32,
@@ -673,10 +673,10 @@
       "deviation_bps": 47,
       "decision": "PAPER_FILL",
       "reason": "spread 47bps, fee edge -13bps over 0.60% round-trip, rr 5.87x, funding +0.00001250/8h disagrees",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 60460767484,
+      "brier_bps": 1789
     },
     {
       "id": 33,
@@ -689,10 +689,10 @@
       "deviation_bps": 47,
       "decision": "PAPER_FILL",
       "reason": "spread 47bps, fee edge -13bps over 0.60% round-trip, rr 5.87x, funding +0.00001250/8h disagrees",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 60460767484,
+      "brier_bps": 1789
     },
     {
       "id": 34,
@@ -705,10 +705,10 @@
       "deviation_bps": 7,
       "decision": "REJECTED",
       "reason": "cooldown: last fill 4s ago, need 300s",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 79653,
+      "brier_bps": 3102
     },
     {
       "id": 35,
@@ -721,10 +721,10 @@
       "deviation_bps": 7,
       "decision": "PAPER_FILL",
       "reason": "spread 7bps, fee edge -53bps over 0.60% round-trip, rr 3.24x, no Hyperliquid market",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 79653,
+      "brier_bps": 3102
     },
     {
       "id": 36,
@@ -737,10 +737,10 @@
       "deviation_bps": 47,
       "decision": "REJECTED",
       "reason": "cooldown: last fill 7s ago, need 300s",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 60460767484,
+      "brier_bps": 1789
     },
     {
       "id": 37,
@@ -753,19 +753,19 @@
       "deviation_bps": 64,
       "decision": "PAPER_FILL",
       "reason": "spread 64bps, fee edge 4bps over 0.60% round-trip, rr 3.76x, no Hyperliquid market",
-      "graded": false,
-      "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "graded": true,
+      "won": true,
+      "horizon_price6": 1654298107,
+      "brier_bps": 1489
     }
   ],
   "summary": {
     "signals_total": 38,
-    "signals_graded": 28,
-    "mean_brier_bps": 3256.4285714285716,
-    "direction_wins": 9,
+    "signals_graded": 38,
+    "mean_brier_bps": 2937.815789473684,
+    "direction_wins": 16,
     "positions_open": 3,
     "positions_closed": 4,
-    "total_pnl_usdt_net": 1.054933
+    "total_pnl_usdt_net": 0.490399
   }
 }
