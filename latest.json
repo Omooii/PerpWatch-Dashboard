@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-01 02:59:32",
-  "generated_at_wib": "2026-12-01 09:59:32",
+  "generated_at_utc": "2026-12-01 15:54:14",
+  "generated_at_wib": "2026-12-01 22:54:14",
   "chain": {
     "id": 177,
     "name": "HSK Chain mainnet",
@@ -12,24 +12,24 @@
   "live": {
     "ETH": {
       "symbol": "ETH",
-      "fetched_at": 1796094221,
-      "twap6": 1672427677,
+      "fetched_at": 1796140696,
+      "twap6": 1685860085,
       "ref6": 1686579747,
-      "chainlink_age_s": 2596
+      "chainlink_age_s": 49071
     },
     "BTC": {
       "symbol": "BTC",
-      "fetched_at": 1796094221,
-      "twap6": 59121568276,
-      "ref6": 59636672447,
-      "chainlink_age_s": 13620
+      "fetched_at": 1796140696,
+      "twap6": 60454722012,
+      "ref6": 60837372090,
+      "chainlink_age_s": 25457
     },
     "HSK": {
       "symbol": "HSK",
-      "fetched_at": 1796094221,
-      "twap6": 79447,
-      "ref6": 79967,
-      "chainlink_age_s": 69470
+      "fetched_at": 1796140696,
+      "twap6": 80357,
+      "ref6": 81671,
+      "chainlink_age_s": 44841
     }
   },
   "mandate": {
@@ -109,10 +109,10 @@
       "closed": false,
       "close_reason": "",
       "realised_pnl6": null,
-      "current_twap6": 59121568276,
-      "running_pnl6": -77267,
-      "dist_to_stop_bps": 99,
-      "dist_to_target_bps": 588
+      "current_twap6": 60454722012,
+      "running_pnl6": 484719,
+      "dist_to_stop_bps": 324,
+      "dist_to_target_bps": 362
     },
     {
       "id": 5,
@@ -126,10 +126,10 @@
       "closed": false,
       "close_reason": "",
       "realised_pnl6": null,
-      "current_twap6": 79447,
-      "running_pnl6": -238712,
-      "dist_to_stop_bps": 34,
-      "dist_to_target_bps": 390
+      "current_twap6": 80357,
+      "running_pnl6": 44905,
+      "dist_to_stop_bps": 148,
+      "dist_to_target_bps": 276
     },
     {
       "id": 6,
@@ -143,10 +143,10 @@
       "closed": false,
       "close_reason": "",
       "realised_pnl6": null,
-      "current_twap6": 1672427677,
-      "running_pnl6": 443978,
-      "dist_to_stop_bps": 308,
-      "dist_to_target_bps": 168
+      "current_twap6": 1685860085,
+      "running_pnl6": 648335,
+      "dist_to_stop_bps": 390,
+      "dist_to_target_bps": 86
     }
   ],
   "signals": [
@@ -769,10 +769,10 @@
       "deviation_bps": 14,
       "decision": "PAPER_FILL",
       "reason": "spread 14bps, fee edge -46bps over 0.60% round-trip, rr 0.14x, funding +0.00001250/8h agrees",
-      "graded": false,
+      "graded": true,
       "won": false,
-      "horizon_price6": 0,
-      "brier_bps": 0
+      "horizon_price6": 1685860085,
+      "brier_bps": 3410
     },
     {
       "id": 39,
@@ -785,6 +785,54 @@
       "deviation_bps": 113,
       "decision": "PAPER_FILL",
       "reason": "spread 113bps, fee edge 53bps over 0.60% round-trip, rr 1.12x, funding +0.00001250/8h agrees",
+      "graded": true,
+      "won": false,
+      "horizon_price6": 60454722012,
+      "brier_bps": 4664
+    },
+    {
+      "id": 40,
+      "timestamp": 1796133611,
+      "asset": "ETH",
+      "direction": "LONG",
+      "confidence_bps": 5340,
+      "twap6": 1685860085,
+      "ref6": 1686579747,
+      "deviation_bps": 4,
+      "decision": "REJECTED",
+      "reason": "duplicate fill: position #6 ETH LONG already open",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 41,
+      "timestamp": 1796133645,
+      "asset": "BTC",
+      "direction": "LONG",
+      "confidence_bps": 5920,
+      "twap6": 60454722012,
+      "ref6": 60837372090,
+      "deviation_bps": 62,
+      "decision": "REJECTED",
+      "reason": "duplicate fill: position #4 BTC LONG already open",
+      "graded": false,
+      "won": false,
+      "horizon_price6": 0,
+      "brier_bps": 0
+    },
+    {
+      "id": 42,
+      "timestamp": 1796133687,
+      "asset": "HSK",
+      "direction": "LONG",
+      "confidence_bps": 7100,
+      "twap6": 80357,
+      "ref6": 81671,
+      "deviation_bps": 160,
+      "decision": "REJECTED",
+      "reason": "duplicate fill: position #5 HSK LONG already open",
       "graded": false,
       "won": false,
       "horizon_price6": 0,
@@ -792,12 +840,12 @@
     }
   ],
   "summary": {
-    "signals_total": 40,
-    "signals_graded": 38,
-    "mean_brier_bps": 2937.815789473684,
+    "signals_total": 43,
+    "signals_graded": 40,
+    "mean_brier_bps": 2992.775,
     "direction_wins": 16,
     "positions_open": 3,
     "positions_closed": 4,
-    "total_pnl_usdt_net": 0.702012
+    "total_pnl_usdt_net": 1.751972
   }
 }
